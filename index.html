@@ -6,42 +6,59 @@
     <style>
       @font-face
       {
-        font-family: "CaskaydiaNerdFontMono";
+        font-family: CaskaydiaNerdFontMono;
         src: url("assets/font/CaskaydiaMonoNerdFontMono-Bold.ttf");
       }
     </style>
     <title>astralarbiter48's Portfolio</title>
   </head>
-  <body>
-    <div class="desktop" style="background-image: src: url("assets/background/bg_pic.jpg")>
+  <body style="margin: 0;">
+    <div class="desktop" style="background-image: url('assets/background/bg-pic.jpg');
+      background-size: cover; background-position: center;">
       <header style="display: flex; justify-content: space-between; align-items: center;
-      background-color: blanchedalmond; height: 7vh; border: 0.2vh solid black;
-      font-size:3vh; color: black; font-family: CaskaydiaNerdFontMono;">
+      background-color: blanchedalmond; height: 40px; border-bottom: 1px solid goldenrod;
+      font-size: 16px; color: black; font-family: CaskaydiaNerdFontMono; padding: 0px 16px;">
         <span>astralarbiter48</span>
         <span>time</span>
       </header>
-      <div class="main" style="font-size:3vh; font-family:CaskaydiaNerdFontMono;">
-        <h1>Greetings Earthlings :D</h1>
-        <h2>I am astral!</h2>
+      <div class="main" style="font-size:3vh; font-family:CaskaydiaNerdFontMono; position: relative; height: calc(100vh - 41px);">
         <section id="introduction">
-          <p>
-            I'm a 15 year old teenager , living in India.
-            I'm currently studying in 10th grade under the ICSE curriculum.
-            I'm fascinated by astronomy, physics and technology and like to dive deep into the workings of everything.
-            I want to pursue astrophysics further in life but for now, I am an aspiring developer.
-          </p>
-          <p>
-            I also spend much of my free time playing video games like Valorant, Rocket League and Geometry Dash.
-            I like a fun challenge/puzzle and have gotten into chess.
-            I also love reading books on all subjects ; whether it be fiction or crime.
-          </p>
-           <p>
-            This webpage is a prologue to my hackclub journey.
-            It will be fun to look back upon this in the future and see how far I've come :p
-            (P.S. : I am VERY new to developing)
-          </p>
+          <div class="window" id="introduction-window" style="width: 600px; background-color: black; color: blanchedalmond;
+            border: 1px solid grey; border-radius: 6px;
+            position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%);">
+            <div class="title" style="background-color: darkslategray; padding: 8px 12px; font-size: 14px; border-bottom: 1px solid grey;
+            display: flex; align-items: center; justify-content: space-between;">
+              <span>introduction.html</span>
+              <div class="controls">
+                <button type="button" style="color: blanchedalmond; background-color: transparent;">-</button>
+                <button type="button" style="color: blanchedalmond; background-color: transparent;">□ </button>
+                <button type="button" style="color: blanchedalmond; background-color: transparent;">x</button>
+              </div>
+            </div>
+            <div class="content" style="padding: 20px; font-size:15px; line-height:22px;
+              max-height: 55vh; overflow-y: auto;">
+              <h1>Greetings Earthlings :D</h1>
+              <h2>I am astral!</h2>
+              <p>
+                I'm a 15 year old teenager , living in India.
+                I'm currently studying in 10th grade under the ICSE curriculum.
+                I'm fascinated by astronomy, physics and technology and like to dive deep into the workings of everything.
+                I want to pursue astrophysics further in life but for now, I am an aspiring developer.
+              </p>
+              <p>
+                I also spend much of my free time playing video games like Valorant, Rocket League and Geometry Dash.
+                I like a fun challenge/puzzle and have gotten into chess.
+                I also love reading books on all subjects ; whether it be fiction or crime.
+              </p>
+              <p>
+                This webpage is a prologue to my hackclub journey.
+                It will be fun to look back upon this in the future and see how far I've come :p
+                (P.S. : I am VERY new to developing)
+              </p>
+            </div>
+          </div>
         </section>
-        <section id="hobbies">
+        <section id="hobbies" style="display: none;">
           <h2>My Hobbies:</h2>
           Things that I am passionate about:
           <div class="constellation">
@@ -49,45 +66,46 @@
               <li>
                 <div class="star" id="astronomy">
                   <button type="button" class="core"></button>
-                <div class="infobox">
-                  <h3>Astronomy</h3>
-                  <p>I love the feeling of looking at the sky and feeling the thrill going to explore what's out there :DD</p>
-                </div>
+                  <div class="infobox">
+                    <h3>Astronomy</h3>
+                    <p>I love the feeling of looking at the sky and feeling the thrill going to explore what's out there :DD</p>
+                  </div>
                 </div>
               </li>
               <li>
                 <div class="star" id="physics">
                   <button type="button" class="core"></button>
-                <div class="infobox">
-                  <h3>Physics</h3>
-                  <p>I like knowing how everything, and I mean EVERYTHING, works :)</p>
-                </div>
+                  <div class="infobox">
+                    <h3>Physics</h3>
+                    <p>I like knowing how everything, and I mean EVERYTHING, works :)</p>
+                  </div>
                 </div>
               </li>
               <li>
                 <div class="star" id="programming">
                   <button type="button" class="core"></button>
-                <div class="infobox">
-                  <h3>Programming</h3>
-                  <p>I like making cool stuff of imagination(more like stuff that others thought of before me XD) into reality</p>
-                </div>
+                  <div class="infobox">
+                    <h3>Programming</h3>
+                    <p>I like making cool stuff of imagination(more like stuff that others thought of before me XD) into reality</p>
+                  </div>
                 </div>
               </li>
               <li>
                 <div class="star" id="gaming">
                   <button type="button" class="core"></button>
-                    <div class="infobox">
-                      <h3>Gaming</h3>
-                      <p>I love to spend my time enjoying all different types of games (tho sometimes its not an enjoyable experience)</p>
-                    </div>
+                  <div class="infobox">
+                    <h3>Gaming</h3>
+                    <p>I love to spend my time enjoying all different types of games (tho sometimes its not an enjoyable experience)</p>
+                  </div>
                 </div>
               </li>
               <li>
                 <div class="star" id="reading">
                   <button type="button" class="core"></button>
-                <div class="infobox">
-                  <h3>Reading</h3>
-                  <p>I'm slowly losing the habit of reading but if you give me a book and time , I will not get up before I finish it LOL</p>
+                  <div class="infobox">
+                    <h3>Reading</h3>
+                    <p>I'm slowly losing the habit of reading but if you give me a book and time , I will not get up before I finish it LOL</p>
+                  </div>
                 </div>
               </li>
             </ol>
