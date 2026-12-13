@@ -22,6 +22,7 @@
         <span id="system-clock">time</span>
       </header>
       <div class="main" style="font-size:3vh; font-family:CaskaydiaNerdFontMono; position: relative; height: calc(100vh - 41px);">
+        <button type="button" class="launcher" id="introduction-open" >Introduction</button>
         <section id="introduction">
           <div class="window" id="introduction-window" style="width: 600px; background-color: black; color: blanchedalmond;
             border: 1px solid grey; border-radius: 6px;
@@ -32,7 +33,7 @@
               <div class="controls">
                 <button type="button" style="color: blanchedalmond; background-color: transparent;">-</button>
                 <button type="button" style="color: blanchedalmond; background-color: transparent;">□ </button>
-                <button type="button" style="color: blanchedalmond; background-color: transparent;">x</button>
+                <button type="button" id="close" style="color: blanchedalmond; background-color: transparent;">x</button>
               </div>
             </div>
             <div class="content" style="padding: 20px; font-size:15px; line-height:22px;
@@ -121,6 +122,17 @@
     }
     time();
     setInterval(time,1000);
+    function closeWindow()
+    {
+      document.getElementById("introduction-window").style.display="none";
+    }
+      document.getElementById("close").addEventListener("click",closeWindow);
+    function openWindow()
+    {
+      document.getElementById("introduction-window").style.display="block";
+    }
+      document.getElementById("introduction-open").addEventListener("click",openWindow);
+
     </script>
   </body>
 </html>
