@@ -1,0 +1,70 @@
+@font-face
+{
+    font-family: CaskaydiaNerdFontMono;
+    src: url("assets/font/CaskaydiaMonoNerdFontMono-Bold.ttf");
+}
+body
+{
+  margin: 0;
+}
+.desktop
+{
+  background-image: url('assets/background/bg-pic.jpg');
+  background-size: cover;
+  background-position: center;
+}
+header
+{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: blanchedalmond;
+  height: 40px;
+  border-bottom: 1px solid goldenrod;
+  font-size: 16px;
+  color: black;
+  font-family: CaskaydiaNerdFontMono;
+  padding: 0px 16px;
+}
+.main
+{
+  font-size:3vh;
+  font-family:CaskaydiaNerdFontMono;
+  position: relative;
+  height: calc(100vh - 41px);
+}
+.window
+{
+  width: 600px;
+  background-color: black;
+  color: blanchedalmond;
+  border: 1px solid grey;
+  border-radius: 6px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%,-50%);
+}
+.title
+{
+  background-color: darkslategray;
+  padding: 8px 12px;
+  font-size: 14px;
+  border-bottom: 1px solid grey;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.controls button
+{
+  color: blanchedalmond;
+  background-color: transparent;
+}
+.content
+{
+  padding: 20px;
+  font-size:15px;
+  line-height:22px;
+  max-height: 55vh;
+  overflow-y: auto;
+}
