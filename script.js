@@ -5,16 +5,22 @@ document.getElementById("system-clock").textContent=rn.toLocaleTimeString();
 }
 time();
 setInterval(time, 1000);
-function closeWindow()
+function closeWindow(element)
 {
-  document.getElementById("introduction-window").style.display="none";
+  element.style.display="none";
 }
-document.getElementById("close").addEventListener("click",closeWindow);
-function openWindow()
+document.getElementById("close").addEventListener("click", function()
 {
-  document.getElementById("introduction-window").style.display="block";
+  closeWindow(document.getElementById("introduction-window"));
+});
+function openWindow(element)
+{
+  element.style.display="block";
 }
-document.getElementById("introduction-open").addEventListener("click",openWindow);
+document.getElementById("introduction-open").addEventListener("click", function()
+{
+  openWindow(document.getElementById("introduction-window"));
+});
 function drag(element,title)
 {
   var initialMouseX = 0;
