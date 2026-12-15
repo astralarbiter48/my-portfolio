@@ -1,4 +1,5 @@
-function time(){
+var highestZ = 1;
+function time() {
   const rn=new Date();
 document.getElementById("system-clock").textContent=rn.toLocaleTimeString();
 }
@@ -14,7 +15,8 @@ closeButtons.forEach(function (close) {
   });
 });
 function openWindow(element){
-  element.style.display="block";
+  element.style.display = "block";
+  raise(element);
 }
 document.getElementById("introduction-open").addEventListener("click", function (){
   openWindow(document.getElementById("introduction-window"));
@@ -28,6 +30,9 @@ function drag(element,title){
   var currentMouseX = 0;
   var currentMouseY = 0;
   title.onmousedown = down;
+  element.addEventListener("mousedown", function () {
+    raise(element);
+  });
   function down(mouseEvent){
     mouseEvent.preventDefault();
     initialMouseX = mouseEvent.clientX;
@@ -50,3 +55,7 @@ function drag(element,title){
 }
 drag(document.getElementById("introduction-window"), document.getElementById("introduction-title"));
 drag(document.getElementById("hobbies-window"),document.getElementById("hobbies-title"));
+function raise(element) {
+  highestZ++;
+  element.style.zIndex = highestZ;
+}
