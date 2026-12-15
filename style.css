@@ -51,6 +51,8 @@ header{
   justify-content: space-between;
   cursor:grab;
   user-select:none;
+  position:relative;
+  z-index:2;
 }
 .controls button{
   color: blanchedalmond;

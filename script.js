@@ -53,9 +53,12 @@ function drag(element,title){
     document.onmouseup = null;
   }
 }
-drag(document.getElementById("introduction-window"), document.getElementById("introduction-title"));
-drag(document.getElementById("hobbies-window"),document.getElementById("hobbies-title"));
+const windows = document.querySelectorAll(".window");
+windows.forEach(function (element,){
+  drag(element,element.querySelector(".title"));
+  });
 function raise(element) {
   highestZ++;
   element.style.zIndex = highestZ;
+  document.querySelector("header").style.zIndex = highestZ + 1;
 }
