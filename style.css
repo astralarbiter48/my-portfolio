@@ -97,3 +97,87 @@ header{
   background-color: rgba(255, 255, 255, 0.2);
   border-radius: 6px;
 }
+.constellation{
+  background-image: url('assets/background/constellation.jpg');
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  width:100%;
+  height:350px;
+  background-color: oklch(12.9% 0.042 264.695);
+  border-radius: 6px;
+}
+.star{
+  position:absolute;
+  width:12px;
+  height:12px;
+  transform:translate(-50%,-50%);
+}
+#astronomy {
+  top: 12.45%;
+  left: 56.2%;
+}
+#physics {
+  top: 59%;
+  left: 50.7%;
+}
+#programming {
+  top: 48%;
+  left: 42%;
+}
+#gaming {
+  top: 9.67%;
+  left: 49.82%;
+}
+#reading {
+  top: 55.55%;
+  left: 18.42%;
+}
+.infobox{
+  display:none;
+  position:absolute;
+  background-color: oklch(20.8% 0.042 265.755);
+  border: 1px solid white;
+  border-radius: 6px;
+  padding: 12px;
+  width:200px;
+  font-size: 12px;
+  line-height: 18px;
+  z-index: 2;
+  left:25px;
+  top:0px;
+}
+.core{
+  width:12px;
+  height:12px;
+  padding:0;
+  border:none;
+  border-radius:50%;
+  background-color: lightyellow;
+  cursor:pointer;
+  box-shadow: 0 0 8px white;
+  display:block;
+}
+.star:hover .infobox{
+  display:block;
+}
+.infobox::before{
+  content:"";
+  position:absolute;
+  width:20px;
+  height:1px;
+  background-color: white;
+  left:-20px;
+  top:6px;
+}
+.line{
+  position: absolute;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  pointer-events:none;
+}
+.star:hover .core{
+  box-shadow: 0 0 18px white;
+}
