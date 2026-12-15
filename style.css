@@ -21,6 +21,8 @@ header{
   color: black;
   font-family: CaskaydiaNerdFontMono;
   padding: 0px 16px;
+  position:relative;
+  z-index:2;
 }
 .main{
   font-size:3vh;
@@ -51,8 +53,6 @@ header{
   justify-content: space-between;
   cursor:grab;
   user-select:none;
-  position:relative;
-  z-index:2;
 }
 .controls button{
   color: blanchedalmond;
