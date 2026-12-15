@@ -54,7 +54,7 @@ header{
   cursor:grab;
   user-select:none;
 }
-.controls button{
+.close{
   color: blanchedalmond;
   background-color: transparent;
 }
