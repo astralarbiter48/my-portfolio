@@ -1,20 +1,16 @@
-@font-face
-{
+@font-face{
     font-family: CaskaydiaNerdFontMono;
     src: url("assets/font/CaskaydiaMonoNerdFontMono-Bold.ttf");
 }
-body
-{
+body{
   margin: 0;
 }
-.desktop
-{
+.desktop{
   background-image: url('assets/background/bg-pic.jpg');
   background-size: cover;
   background-position: center;
 }
-header
-{
+header{
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -26,15 +22,13 @@ header
   font-family: CaskaydiaNerdFontMono;
   padding: 0px 16px;
 }
-.main
-{
+.main{
   font-size:3vh;
   font-family:CaskaydiaNerdFontMono;
   position: relative;
   height: calc(100vh - 41px);
 }
-.window
-{
+.window{
   width: 600px;
   background-color: black;
   color: blanchedalmond;
@@ -45,8 +39,7 @@ header
   left: 50%;
   transform: translate(-50%,-50%);
 }
-.title
-{
+.title{
   background-color: darkslategray;
   padding: 8px 12px;
   font-size: 14px;
@@ -57,13 +50,11 @@ header
   cursor:grab;
   user-select:none;
 }
-.controls button
-{
+.controls button{
   color: blanchedalmond;
   background-color: transparent;
 }
-.content
-{
+.content{
   padding: 20px;
   font-size:15px;
   line-height:22px;

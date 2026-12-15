@@ -1,43 +1,41 @@
-function time()
-{
+function time(){
   const rn=new Date();
 document.getElementById("system-clock").textContent=rn.toLocaleTimeString();
 }
 time();
 setInterval(time, 1000);
-function closeWindow(element)
-{
+function closeWindow(element){
   element.style.display="none";
 }
-document.getElementById("close").addEventListener("click", function()
-{
-  closeWindow(document.getElementById("introduction-window"));
+const closeButtons = document.querySelectorAll(".close");
+closeButtons.forEach(function (close) {
+  close.addEventListener("click", function () {
+    closeWindow(close.closest(".window"));
+  });
 });
-function openWindow(element)
-{
+function openWindow(element){
   element.style.display="block";
 }
-document.getElementById("introduction-open").addEventListener("click", function()
-{
+document.getElementById("introduction-open").addEventListener("click", function (){
   openWindow(document.getElementById("introduction-window"));
 });
-function drag(element,title)
-{
+document.getElementById("hobbies-open").addEventListener("click", function (){
+  openWindow(document.getElementById("hobbies-window"));
+});
+function drag(element,title){
   var initialMouseX = 0;
   var initialMouseY = 0;
   var currentMouseX = 0;
   var currentMouseY = 0;
   title.onmousedown = down;
-  function down(mouseEvent)
-  {
+  function down(mouseEvent){
     mouseEvent.preventDefault();
     initialMouseX = mouseEvent.clientX;
     initialMouseY = mouseEvent.clientY;
     document.onmousemove = move;
     document.onmouseup = up;
   }
-  function move(mouseEvent)
-  {
+  function move(mouseEvent){
     currentMouseX = initialMouseX - mouseEvent.clientX;
     currentMouseY = initialMouseY - mouseEvent.clientY;
     initialMouseX = mouseEvent.clientX;
@@ -45,10 +43,10 @@ function drag(element,title)
     element.style.top = (element.offsetTop - currentMouseY) + "px";
     element.style.left = (element.offsetLeft - currentMouseX) + "px";
   }
-  function up()
-  {
+  function up(){
     document.onmousemove = null;
     document.onmouseup = null;
   }
 }
-drag(document.getElementById("introduction-window"),document.getElementById("introduction-title"));
+drag(document.getElementById("introduction-window"), document.getElementById("introduction-title"));
+drag(document.getElementById("hobbies-window"),document.getElementById("hobbies-title"));
