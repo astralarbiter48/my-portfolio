@@ -200,3 +200,15 @@ header{
 .star:hover{
   z-index:3;
 }
+#notes-editor{
+  width:100%;
+  height:250px;
+  box-sizing:border-box;
+  background-color: transparent;
+  color:inherit;
+  font-family: inherit;
+  padding: 10px;
+  border: 1px solid darkslategray;
+  resize: none;
+  line-height: 1.5;
+}

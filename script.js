@@ -1,7 +1,7 @@
 var highestZ = 1;
 function time() {
   const rn=new Date();
-document.getElementById("system-clock").textContent=rn.toLocaleTimeString();
+  document.getElementById("system-clock").textContent=rn.toLocaleTimeString();
 }
 time();
 setInterval(time, 1000);
@@ -23,6 +23,9 @@ document.getElementById("about-open").addEventListener("click", function (){
 });
 document.getElementById("map-open").addEventListener("click", function (){
   openWindow(document.getElementById("map-window"));
+});
+document.getElementById("notes-open").addEventListener("click", function () {
+  openWindow(document.getElementById("notes-window"));
 });
 function drag(element,title){
   var initialMouseX = 0;
@@ -62,3 +65,7 @@ function raise(element) {
   element.style.zIndex = highestZ;
   document.querySelector("header").style.zIndex = highestZ + 1;
 }
+document.getElementById("notes-editor").value = localStorage.getItem("astralOS-notes");
+document.getElementById("notes-editor").addEventListener("input", function () {
+  localStorage.setItem("astralOS-notes", document.getElementById("notes-editor").value);
+});
