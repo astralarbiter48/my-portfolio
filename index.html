@@ -9,111 +9,98 @@
   <body>
     <div class="desktop">
       <header>
-        <span>astralarbiter48</span>
+        <span>astralOS</span>
         <span id="system-clock">time</span>
       </header>
       <div class="main">
         <div class="icons">
-          <button type="button" class="launcher" id="introduction-open" >
+          <button type="button" class="launcher" id="about-open" >
             <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="app-icon">
               <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 0 0-3.375-3.375h-1.5A1.125 1.125 0 0 1 13.5 7.125v-1.5a3.375 3.375 0 0 0-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 0 0-9-9Z" />
             </svg>
-            <span class="label">Introduction</span>
+            <span class="label">about</span>
           </button>
-          <button type="button" class="launcher" id="hobbies-open">
+          <button type="button" class="launcher" id="map-open">
             <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="app-icon">
               <path stroke-linecap="round" stroke-linejoin="round" d="M9.813 15.904 9 18.75l-.813-2.846a4.5 4.5 0 0 0-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 0 0 3.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 0 0 3.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 0 0-3.09 3.09ZM18.259 8.715 18 9.75l-.259-1.035a3.375 3.375 0 0 0-2.455-2.456L14.25 6l1.036-.259a3.375 3.375 0 0 0 2.455-2.456L18 2.25l.259 1.035a3.375 3.375 0 0 0 2.456 2.456L21.75 6l-1.035.259a3.375 3.375 0 0 0-2.456 2.456ZM16.894 20.567 16.5 21.75l-.394-1.183a2.25 2.25 0 0 0-1.423-1.423L13.5 18.75l1.183-.394a2.25 2.25 0 0 0 1.423-1.423l.394-1.183.394 1.183a2.25 2.25 0 0 0 1.423 1.423l1.183.394-1.183.394a2.25 2.25 0 0 0-1.423 1.423Z" />
             </svg>
-            <span class="label">Hobbies</span>
+            <span class="label">star map</span>
           </button>
         </div>
-        <section id="introduction">
-          <div class="window" id="introduction-window">
-            <div class="title" id="introduction-title">
-              <span>introduction.html</span>
-              <button type="button" class="close">x</button>
-            </div>
-            <div class="content">
-              <h1>Greetings Earthlings :D</h1>
-              <h2>I am astral!</h2>
-              <p>
-                I'm 15 years old , living in India.
-                I'm currently studying in 10th grade under the ICSE curriculum.
-                I'm fascinated by astronomy, physics and technology and like to dive deep into the workings of everything.
-                I want to pursue astrophysics further in life but for now, I am an aspiring developer.
-              </p>
-              <p>
-                I also spend much of my free time playing video games like Valorant, Rocket League and Geometry Dash.
-                I also love playing chess.
-                I also love reading books on all subjects ; whether it be fiction or crime.
-              </p>
-              <p>
-                This webpage is a prologue to my hackclub journey.
-                It will be fun to look back upon this in the future and see how far I've come :p
-                (P.S. : I am VERY new to developing)
-              </p>
-            </div>
+        <div class="window" id="about-window">
+          <div class="title" id="about-title">
+            <span>about.html</span>
+            <button type="button" class="close">x</button>
           </div>
-        </section>
-        <section id="hobbies">
-          <div class="window" id="hobbies-window">
-            <div class="title" id="hobbies-title">
-              <span>hobbies.html</span>
-              <div class="controls">
-                <button type="button" class="minimize">-</button>
-                <button type="button" class="maximize">□ </button>
-                <button type="button" class="close">x</button>
+          <div class="content">
+            <h1>Greetings Earthlings :D</h1>
+            <p>
+              I am astral, a 15 year old aspiring developer
+              who spends way too much time thinking about how space and things work.
+              This was supposed to be a simple portfolio ,
+              but I may have gotten a little bit carried away ... and now its an entire webOS XD
+            </p>
+            <p>
+              Feel free to explore my first project :)
+            </p>
+            <p>
+              P.S. I am still figuring out this whole developing thing :P
+            </p>
+          </div>
+        </div>
+        <div class="window" id="map-window">
+          <div class="title" id="map-title">
+            <span>map.html</span>
+            <button type="button" class="close">x</button>
+          </div>
+          <div class="content">
+            <h2>Cassiopeia</h2>
+            Hover over a star to learn more ...
+            <div class="constellation">
+              <svg class="line" viewBox="0 0 100 100" preserveAspectRatio="none">
+                <line x1="10" y1="20" x2="28" y2="60" stroke="white" stroke-width="1" vector-effect="non-scaling-stroke"/>
+                <line x1="28" y1="60" x2="48" y2="30" stroke="white" stroke-width="1" vector-effect="non-scaling-stroke"/>
+                <line x1="48" y1="30" x2="66" y2="50" stroke="white" stroke-width="1" vector-effect="non-scaling-stroke"/>
+                <line x1="66" y1="50" x2="84" y2="20" stroke="white" stroke-width="1" vector-effect="non-scaling-stroke"/>
+              </svg>
+              <div class="star" id="caph">
+                <button type="button" class="core"></button>
+                <div class="infobox">
+                  <h3>Caph</h3>
+                  <p>Caph is a yellow-white giant star in the constellation Cassiopeia, located about 54.7 light years from Earth.</p>
+                </div>
               </div>
-            </div>
-            <div class="content">
-              <h2>My Hobbies:</h2>
-              Things that I am passionate about:
-              <div class="constellation">
-                <svg class="line" viewBox="0 0 100 100" preserveAspectRatio="none">
-                  <line x1="56.2" x2="49.82" y1="12.45" y2="9.67" stroke="white" stroke-width="1" vector-effect="non-scaling-stroke"></line>
-                  <line x1="49.82" x2="42" y1="9.67" y2="48" stroke="white" stroke-width="1" vector-effect="non-scaling-stroke"></line>
-                  <line x1="42" x2="50.7" y1="48" y2="59" stroke="white" stroke-width="1" vector-effect="non-scaling-stroke"></line>
-                    <line x1="42" x2="18.42" y1="48" y2="55.55" stroke="white" stroke-width="1" vector-effect="non-scaling-stroke"></line>
-                </svg>
-                <div class="star" id="astronomy">
-                  <button type="button" class="core"></button>
-                  <div class="infobox">
-                    <h3>Astronomy</h3>
-                    <p>I love the feeling of looking at the sky and feeling the thrill going to explore what's out there :DD</p>
-                  </div>
+              <div class="star" id="schedar">
+                <button type="button" class="core"></button>
+                <div class="infobox">
+                  <h3>Schedar</h3>
+                  <p>Schedar (Alpha Cassiopeiae) is an orange giant star about 228 light years away and the brightest star in the constellation Cassiopeia.</p>
                 </div>
-                <div class="star" id="physics">
-                  <button type="button" class="core"></button>
-                  <div class="infobox">
-                    <h3>Physics</h3>
-                    <p>I like knowing how everything, and I mean EVERYTHING, works :)</p>
-                  </div>
+              </div>
+              <div class="star" id="gamma">
+                <button type="button" class="core"></button>
+                <div class="infobox">
+                  <h3>Gamma</h3>
+                  <p>Gamma Cassiopeiae is a blue, rapidly spinning Be star at the center of Cassiopeia's "W" asterism, about 550 light years away.</p>
                 </div>
-                <div class="star" id="programming">
-                  <button type="button" class="core"></button>
-                  <div class="infobox">
-                    <h3>Programming</h3>
-                    <p>I like making cool stuff of imagination(more like stuff that others thought of before me XD) into reality</p>
-                  </div>
+              </div>
+              <div class="star" id="ruchbah">
+                <button type="button" class="core"></button>
+                <div class="infobox">
+                  <h3>Ruchbah</h3>
+                  <p>Ruchbah (Delta Cassiopeiae) is an eclipsing binary subgiant star about 99.4 light-years away in the constellation Cassiopeia.</p>
                 </div>
-                <div class="star" id="gaming">
-                  <button type="button" class="core"></button>
-                  <div class="infobox">
-                    <h3>Gaming</h3>
-                    <p>I love to spend my time enjoying all different types of games (tho sometimes its not an enjoyable experience)</p>
-                  </div>
-                </div>
-                <div class="star" id="reading">
-                  <button type="button" class="core"></button>
-                  <div class="infobox">
-                    <h3>Reading</h3>
-                    <p>I'm slowly losing the habit of reading but if you give me a book and time , I will not get up before I finish it LOL</p>
-                  </div>
+              </div>
+              <div class="star" id="segin">
+                <button type="button" class="core"></button>
+                <div class="infobox">
+                  <h3>Segin</h3>
+                  <p>Segin is a blue-white main-sequence star in the constellation Cassiopeia, officially designated Epsilon Cassiopeiae.</p>
                 </div>
               </div>
             </div>
           </div>
-        </section>
+        </div>
       </div>
     </div>
     <script src="script.js"></script>

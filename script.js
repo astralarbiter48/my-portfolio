@@ -18,11 +18,11 @@ function openWindow(element){
   element.style.display = "block";
   raise(element);
 }
-document.getElementById("introduction-open").addEventListener("click", function (){
-  openWindow(document.getElementById("introduction-window"));
+document.getElementById("about-open").addEventListener("click", function (){
+  openWindow(document.getElementById("about-window"));
 });
-document.getElementById("hobbies-open").addEventListener("click", function (){
-  openWindow(document.getElementById("hobbies-window"));
+document.getElementById("map-open").addEventListener("click", function (){
+  openWindow(document.getElementById("map-window"));
 });
 function drag(element,title){
   var initialMouseX = 0;
