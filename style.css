@@ -212,3 +212,33 @@ header{
   resize: none;
   line-height: 1.5;
 }
+.calc-keypad{
+  display:grid;
+  grid-template-columns: repeat(4,1fr);
+  gap:8px;
+}
+.calc-key{
+  height:45px;
+  background-color: darkslategray;
+  color:blanchedalmond;
+  font-family: inherit;
+  font-size:18px;
+  border:1px solid gray;
+  cursor:pointer;
+}
+.calc-key[data-value="0"]{
+  grid-column:span 2;
+}
+#calc-window{
+  width:320px;
+}
+#calc-display{
+  background-color:oklch(21.8% 0.008 223.9);
+  border: 1px solid darkslategray;
+  text-align: right;
+  font-size: 28px;
+  padding: 12px;
+  margin-bottom: 10px;
+  overflow-x:auto;
+  white-space:nowrap;
+}
