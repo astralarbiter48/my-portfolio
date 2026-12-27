@@ -9,16 +9,17 @@ body{
   background-image: url('assets/background/bg-pic.jpg');
   background-size: cover;
   background-position: center;
+  background-color: #160D24;
 }
 header{
   display: flex;
   justify-content: space-between;
   align-items: center;
-  background-color: blanchedalmond;
+  background-color: #422052;
   height: 40px;
-  border-bottom: 1px solid goldenrod;
+  border-bottom: 1px solid #75428D;
   font-size: 16px;
-  color: black;
+  color: #F7EFFF;
   font-family: CaskaydiaNerdFontMono;
   padding: 0px 16px;
   position:relative;
@@ -32,9 +33,9 @@ header{
 }
 .window{
   width: 600px;
-  background-color: black;
-  color: blanchedalmond;
-  border: 1px solid grey;
+  background-color: #241433;
+  color: #F7EFFF;
+  border: 1px solid #75428D;
   border-radius: 6px;
   position: absolute;
   top: 50%;
@@ -46,10 +47,10 @@ header{
   max-width: calc(100vw - 24px);
 }
 .title{
-  background-color: darkslategray;
+  background-color: 	#422052;
   padding: 8px 12px;
   font-size: 14px;
-  border-bottom: 1px solid grey;
+  border-bottom: 1px solid #75428D;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -57,8 +58,24 @@ header{
   user-select:none;
 }
 .close{
-  color: blanchedalmond;
-  background-color: transparent;
+  background: transparent;
+  color: #F7EFFF;
+  border: none;
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: inherit;
+  font-size: 18px;
+  line-height: 1;
+  cursor: pointer;
+}
+.close:hover{
+  background-color: rgba(255, 131, 183, 0.2);
+  color: #FF83B7;
 }
 .content{
   padding: 20px;
@@ -82,7 +99,7 @@ header{
 .launcher{
   background-color: transparent;
   border:none;
-  color:blanchedalmond;
+  color:#F7EFFF;
   display:flex;
   flex-direction: column;
   align-items: center;
@@ -92,11 +109,11 @@ header{
   width:120px;
 }
 .launcher:hover{
-  background-color: rgba(255, 255, 255, 0.12);
+  background-color:rgba(210, 139, 255, 0.14);
   border-radius: 6px;
 }
 .launcher:focus{
-  background-color: rgba(255, 255, 255, 0.2);
+  background-color: rgba(210, 139, 255, 0.22);
   border-radius: 6px;
 }
 .constellation{
@@ -106,7 +123,7 @@ header{
   position: relative;
   width:100%;
   height:350px;
-  background-color: oklch(12.9% 0.042 264.695);
+  background-color: #160D24;
   border-radius: 6px;
 }
 .star{
@@ -138,8 +155,8 @@ header{
 .infobox{
   display:none;
   position:absolute;
-  background-color: oklch(20.8% 0.042 265.755);
-  border: 1px solid white;
+  background-color: #241433;
+  border: 1px solid #D28BFF;
   border-radius: 6px;
   padding: 12px;
   width:200px;
@@ -163,14 +180,14 @@ header{
 .star:hover .infobox{
   display:block;
 }
-.infobox::before{
-  content:"";
-  position:absolute;
-  width:20px;
-  height:1px;
-  background-color: white;
-  left:-20px;
-  top:6px;
+  .infobox::before{
+    content:"";
+    position:absolute;
+    width:20px;
+    height:1px;
+    background-color: #D28BFF;
+    left:-20px;
+    top:6px;
 }
 .line{
   position: absolute;
@@ -210,7 +227,7 @@ header{
   color:inherit;
   font-family: inherit;
   padding: 10px;
-  border: 1px solid darkslategray;
+  border: 1px solid #75428D;
   resize: none;
   line-height: 1.5;
 }
@@ -221,11 +238,11 @@ header{
 }
 .calc-key{
   height:45px;
-  background-color: darkslategray;
-  color:blanchedalmond;
+  background-color: #422052;
+  color:#F7EFFF;
   font-family: inherit;
   font-size:18px;
-  border:1px solid gray;
+  border:1px solid #75428D;
   cursor:pointer;
 }
 .calc-key[data-value="0"]{
@@ -235,8 +252,8 @@ header{
   width:320px;
 }
 #calc-display{
-  background-color:oklch(21.8% 0.008 223.9);
-  border: 1px solid darkslategray;
+  background-color:	#160D24;
+  border: 1px solid #75428D;
   text-align: right;
   font-size: 28px;
   padding: 12px;
@@ -265,10 +282,10 @@ header{
   bottom: 100%;
   right: 0;
   width: 220px;
-  background-color: blanchedalmond;
-  color: black;
+  background-color: #F7EFFF;
+  color: #241433;
   padding: 12px;
-  border: 1px solid darkslategray;
+  border: 1px solid #D28BFF;
   border-radius: 8px;
   font-size: 14px;
 }
@@ -276,4 +293,22 @@ header{
   #spacey-avatar{
     width: 120px;
   }
+}
+#spacey-app-launcher{
+  background-color: #D28BFF;
+  color: #241433;
+  border: 1px solid #75428D;
+   border-radius: 5px;
+   padding: 7px 12px;
+   font-family: inherit;
+   font-size: 13px;
+   cursor: pointer;
+}
+#spacey-app-launcher:hover{
+  background-color: #FF83B7;
+}
+.map-note{
+  color: #FF83B7;
+  font-size: 13px;
+  margin: 4px 0 12px;
 }
