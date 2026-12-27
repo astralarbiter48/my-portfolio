@@ -43,7 +43,7 @@ header{
   display:none;
   z-index:1;
   box-sizing:border-box;
-  max-width: calc(100vw-24px);
+  max-width: calc(100vw - 24px);
 }
 .title{
   background-color: darkslategray;

@@ -68,9 +68,10 @@ function raise(element) {
   element.style.zIndex = highestZ;
   document.querySelector("header").style.zIndex = highestZ + 1;
 }
-document.getElementById("notes-editor").value = localStorage.getItem("astralOS-notes");
-document.getElementById("notes-editor").addEventListener("input", function () {
-  localStorage.setItem("astralOS-notes", document.getElementById("notes-editor").value);
+const notes = document.getElementById("notes-editor");
+notes.value = localStorage.getItem("astralOS-notes") || "";
+notes.addEventListener("input", function () {
+  localStorage.setItem("astralOS-notes", notes.value);
 });
 const calcDisplay = document.getElementById("calc-display");
 const calcKeys = document.querySelectorAll(".calc-key");
