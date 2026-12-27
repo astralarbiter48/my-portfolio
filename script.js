@@ -60,7 +60,7 @@ function drag(element,title){
   }
 }
 const windows = document.querySelectorAll(".window");
-windows.forEach(function (element,){
+windows.forEach(function (element){
   drag(element,element.querySelector(".title"));
   });
 function raise(element) {
@@ -123,7 +123,7 @@ calcKeys.forEach(function (key) {
       clearCalc();
     else if (value === "delete") {
       if (!waitingForOperand)
-        calcDisplay.textContent = calcDisplay.textContent.slice(0, -1) || 0;
+        calcDisplay.textContent = calcDisplay.textContent.slice(0, -1) || "0";
       if (calcDisplay.textContent === "-")
         calcDisplay.textContent = "0";
     }
@@ -149,7 +149,7 @@ calcKeys.forEach(function (key) {
     else if (value === "%") {
       if (calcDisplay.textContent === "error")
         return;
-      if (operator !== null && !waitingForOperand)
+      if (operator !== null && waitingForOperand)
         return;
       calcDisplay.textContent = Number((Number(calcDisplay.textContent)/100).toPrecision(12));
     }
@@ -163,4 +163,82 @@ calcKeys.forEach(function (key) {
       }
     }
   });
+});
+const spaceyDialogue = [
+  "hello there,a human!",
+  "being a paperclip in space was NOT on my 2026 bucket list",
+  "stop touching me dawg",
+  "I like trains but got sent to space instead :(",
+  "This helmet is so tight it's making me loose my springiness",
+  "my owner threw me so hard I ended up in space -_-",
+  "Whatever can go wrong, will go wrong",
+  "stop clicking me, im trying to look busy",
+  "bro do u have the directions to Earth?",
+  "my existence is questionable, but that's fine...",
+  "i have absolutely no idea how i ended up here.",
+  "there are absolutely zero thoughts in my brain (do I even have one??)"
+];
+const spaceySuggestions = [
+  {
+    message: "forgot something? happens to me all the time",
+    label: "Open Mission Notes",
+    windowID: "notes-window"
+  },
+  {
+    message: "wanna explore the cosmos with me?",
+    label: "Open Star Map",
+    windowID: "map-window"
+  },
+  {
+    message: "precise calculations are necessary for blowing stuff up",
+    label: "Open Calculator",
+    windowID: "calc-window"
+  },
+  {
+    message: "want to check the logs?",
+    label: "Open Mission Notes",
+    windowID: "notes-window"
+  },
+  {
+    message: "look! stars :D",
+    label: "Open Star Map",
+    windowID: "map-window"
+  },
+  {
+    message: "need help with numbers?",
+    label: "Open Calculator",
+    windowID: "calc-window"
+  }
+];
+let suggestedWindowID = null;
+const spaceySpeechBubble = document.getElementById("spacey-speech-bubble");
+const spaceyMessage = document.getElementById("spacey-message");
+const spaceyAppLauncher = document.getElementById("spacey-app-launcher");
+document.getElementById("spacey-open").addEventListener("click", function () {
+  if (spaceySpeechBubble.style.display === "block") {
+    spaceySpeechBubble.style.display = "none";
+    return;
+  }
+  if (Math.random() < 0.40) {
+    const rng = Math.floor(Math.random() * spaceySuggestions.length);
+    const sugg = spaceySuggestions[rng];
+    spaceyMessage.textContent = sugg.message;
+    spaceyAppLauncher.textContent = sugg.label;
+    spaceyAppLauncher.hidden = false;
+    suggestedWindowID = sugg.windowID;
+  }
+  else {
+    const rng = Math.floor(Math.random() * spaceyDialogue.length);
+    spaceyMessage.textContent = spaceyDialogue[rng];
+    spaceyAppLauncher.hidden = true;
+    suggestedWindowID = null;
+  }
+  spaceySpeechBubble.style.display = "block";
+});
+spaceyAppLauncher.addEventListener("click", function () {
+  if (suggestedWindowID === null)
+    return;
+  openWindow(document.getElementById(suggestedWindowID));
+  spaceySpeechBubble.style.display = "none";
+  suggestedWindowID = null;
 });
